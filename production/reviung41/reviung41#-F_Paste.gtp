@@ -1,0 +1,38 @@
+G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,8.0.5*
+G04 #@! TF.CreationDate,2024-10-08T04:14:08+08:00*
+G04 #@! TF.ProjectId,reviung41#,72657669-756e-4673-9431-232e6b696361,rev?*
+G04 #@! TF.SameCoordinates,Original*
+G04 #@! TF.FileFunction,Paste,Top*
+G04 #@! TF.FilePolarity,Positive*
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 8.0.5) date 2024-10-08 04:14:08*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+G04 Aperture macros list*
+%AMRotRect*
+0 Rectangle, with rotation*
+0 The origin of the aperture is its center*
+0 $1 length*
+0 $2 width*
+0 $3 Rotation angle, in degrees counterclockwise*
+0 Add horizontal line*
+21,1,$1,$2,0,0,$3*%
+G04 Aperture macros list end*
+%ADD10RotRect,1.000000X0.800000X170.000000*%
+%ADD11RotRect,0.700000X1.500000X170.000000*%
+G04 APERTURE END LIST*
+D10*
+G04 #@! TO.C,Tog1*
+X43806217Y13501564D03*
+X44189979Y15677989D03*
+X36617120Y14769196D03*
+X37000883Y16945621D03*
+D11*
+X42314615Y13104547D03*
+X39360191Y13625491D03*
+X37882980Y13885963D03*
+G04 #@! TD*
+M02*
